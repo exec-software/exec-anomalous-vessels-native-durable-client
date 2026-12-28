@@ -23,5 +23,5 @@ anomalous-abi.workspace = true
 anomalous-editor-contract = { path = "../../crates/editor-contract" }
 anomalous-native-runtime = { path = "../../crates/native-runtime" }
 anomalous-document-protocol = { path = "../../crates/document-protocol" }
-anomalous-workspace-service = { path = "../anomalous-workspace-service", optional = true }
+anomalous-workspace-service = { path = "../workspace-service", optional = true }
 anomalous-desktop-workspace = { path = "../../crates/desktop-workspace", optional = true }
